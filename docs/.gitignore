@@ -1,3 +1,4 @@
 # temporary files
-system_design_unified copy
-system_design_unified
+system_design_unified copy.md
+*.tmp
+*.bak
